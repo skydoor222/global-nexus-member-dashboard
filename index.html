@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Nexus Member</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="メインナビゲーション">
+        <div class="brand">
+          <div class="brand-mark">GN</div>
+          <div>
+            <p>Global Nexus</p>
+            <span>Member Portal</span>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" type="button">
+            <i data-lucide="home"></i>
+            <span>ホーム</span>
+          </button>
+          <button class="nav-item" type="button">
+            <i data-lucide="calendar-days"></i>
+            <span>セッション</span>
+          </button>
+          <button class="nav-item" type="button">
+            <i data-lucide="bot"></i>
+            <span>AIコーチ</span>
+          </button>
+          <button class="nav-item" type="button">
+            <i data-lucide="book-open-check"></i>
+            <span>進学DB</span>
+          </button>
+          <button class="nav-item" type="button">
+            <i data-lucide="users"></i>
+            <span>コミュニティ</span>
+          </button>
+          <button class="nav-item" type="button">
+            <i data-lucide="line-chart"></i>
+            <span>成長記録</span>
+          </button>
+        </nav>
+
+        <div class="profile-card">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=160&q=80" alt="生徒プロフィール" />
+          <div>
+            <strong>Riko S.</strong>
+            <span>Grade 10 / US志望</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Student Dashboard</p>
+            <h1>こんにちは、Rikoさん</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="search">
+              <i data-lucide="search"></i>
+              <input type="search" placeholder="大学・メンター・合格事例を検索" />
+            </div>
+            <button class="icon-button" type="button" aria-label="通知">
+              <i data-lucide="bell"></i>
+              <span class="notification-dot"></span>
+            </button>
+            <button class="primary-button" type="button">
+              <i data-lucide="message-circle-plus"></i>
+              <span>相談する</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="hero-panel">
+          <div class="hero-copy">
+            <p class="label">Next Session</p>
+            <h2>Stanford生と話す、AI時代の進路設計</h2>
+            <p class="hero-text">
+              あなたの関心テーマ「AI × 医療 × 起業」に合わせた少人数ディスカッションです。開始前にAIコーチが質問案を準備しています。
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button" type="button">
+                <i data-lucide="video"></i>
+                <span>入室する</span>
+              </button>
+              <button class="secondary-button" type="button">
+                <i data-lucide="file-pen-line"></i>
+                <span>質問を準備</span>
+              </button>
+            </div>
+          </div>
+          <div class="session-card">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80" alt="海外大学生とのセッション" />
+            <div class="session-overlay">
+              <span>Today 20:00</span>
+              <strong>残り 42 分</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="quick-grid" aria-label="今日のステータス">
+          <article class="quick-card">
+            <i data-lucide="calendar-check"></i>
+            <div>
+              <span>今月の参加</span>
+              <strong>7 / 8 回</strong>
+            </div>
+          </article>
+          <article class="quick-card">
+            <i data-lucide="sparkles"></i>
+            <div>
+              <span>AI添削</span>
+              <strong>12 件完了</strong>
+            </div>
+          </article>
+          <article class="quick-card">
+            <i data-lucide="target"></i>
+            <div>
+              <span>進路準備度</span>
+              <strong>64%</strong>
+            </div>
+          </article>
+          <article class="quick-card">
+            <i data-lucide="network"></i>
+            <div>
+              <span>接点メンター</span>
+              <strong>18 名</strong>
+            </div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel wide">
+            <div class="panel-header">
+              <div>
+                <p class="label">Roadmap</p>
+                <h3>海外進学ロードマップ</h3>
+              </div>
+              <button class="text-button" type="button">詳細</button>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item done">
+                <span></span>
+                <div>
+                  <strong>関心テーマ整理</strong>
+                  <p>AI医療、BioTech、社会起業の3軸で仮説化</p>
+                </div>
+              </div>
+              <div class="timeline-item active">
+                <span></span>
+                <div>
+                  <strong>活動実績づくり</strong>
+                  <p>海外大学生メンターと研究ミニプロジェクトを開始</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span></span>
+                <div>
+                  <strong>大学リスト作成</strong>
+                  <p>Reach / Match / Safety をAIコーチが提案予定</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span></span>
+                <div>
+                  <strong>Essay・面接準備</strong>
+                  <p>合格事例DBを参照しながらドラフト作成</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">AI Coach</p>
+                <h3>今日の提案</h3>
+              </div>
+              <i data-lucide="bot" class="panel-icon"></i>
+            </div>
+            <div class="coach-box">
+              <p>次回セッションでは「なぜ米国でAI医療を学びたいのか」を1分で話せるようにしましょう。</p>
+              <button class="secondary-button" type="button">
+                <i data-lucide="mic"></i>
+                <span>面接練習</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Mentors</p>
+                <h3>おすすめメンター</h3>
+              </div>
+              <button class="text-button" type="button">全員</button>
+            </div>
+            <div class="mentor-list">
+              <div class="mentor-item">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Maya" />
+                <div>
+                  <strong>Maya K.</strong>
+                  <span>Stanford / Bioengineering</span>
+                </div>
+                <button class="icon-button small" type="button" aria-label="予約">
+                  <i data-lucide="calendar-plus"></i>
+                </button>
+              </div>
+              <div class="mentor-item">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Ken" />
+                <div>
+                  <strong>Ken M.</strong>
+                  <span>UPenn / Venture</span>
+                </div>
+                <button class="icon-button small" type="button" aria-label="予約">
+                  <i data-lucide="calendar-plus"></i>
+                </button>
+              </div>
+              <div class="mentor-item">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Sara" />
+                <div>
+                  <strong>Sara L.</strong>
+                  <span>UCL / Global Health</span>
+                </div>
+                <button class="icon-button small" type="button" aria-label="予約">
+                  <i data-lucide="calendar-plus"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Database</p>
+                <h3>あなた向け合格事例</h3>
+              </div>
+            </div>
+            <div class="case-list">
+              <button type="button">
+                <span>Stanford</span>
+                <strong>AI医療リサーチ経験</strong>
+                <small>Essay / 活動設計 / 面接</small>
+              </button>
+              <button type="button">
+                <span>Duke</span>
+                <strong>BioTech起業プロジェクト</strong>
+                <small>奨学金 / 推薦状 / 課外活動</small>
+              </button>
+              <button type="button">
+                <span>UCL</span>
+                <strong>Global Health志望</strong>
+                <small>Personal Statement / CV</small>
+              </button>
+            </div>
+          </article>
+
+          <article class="panel wide">
+            <div class="panel-header">
+              <div>
+                <p class="label">Community</p>
+                <h3>参加できるプログラム</h3>
+              </div>
+              <div class="segmented" role="tablist" aria-label="プログラム種別">
+                <button type="button" class="active">今週</button>
+                <button type="button">今月</button>
+                <button type="button">保存済</button>
+              </div>
+            </div>
+            <div class="program-grid">
+              <article class="program-card">
+                <div class="program-date">5/23</div>
+                <div>
+                  <strong>Ivy Essay Lab</strong>
+                  <p>海外大学生と志望理由を磨く4名制ワークショップ</p>
+                </div>
+                <span class="pill amber">残2</span>
+              </article>
+              <article class="program-card">
+                <div class="program-date">5/25</div>
+                <div>
+                  <strong>Founder Talk</strong>
+                  <p>学生起業家から聞く、プロジェクトの作り方</p>
+                </div>
+                <span class="pill green">予約済</span>
+              </article>
+              <article class="program-card">
+                <div class="program-date">5/28</div>
+                <div>
+                  <strong>Parent Briefing</strong>
+                  <p>保護者向け、海外進学費用と奨学金の整理</p>
+                </div>
+                <span class="pill blue">保護者</span>
+              </article>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="label">Progress</p>
+                <h3>スキル成長</h3>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div>
+                <span>Discussion</span>
+                <strong>78%</strong>
+                <div class="bar"><span style="width: 78%"></span></div>
+              </div>
+              <div>
+                <span>Essay</span>
+                <strong>58%</strong>
+                <div class="bar coral"><span style="width: 58%"></span></div>
+              </div>
+              <div>
+                <span>Interview</span>
+                <strong>66%</strong>
+                <div class="bar blue"><span style="width: 66%"></span></div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
